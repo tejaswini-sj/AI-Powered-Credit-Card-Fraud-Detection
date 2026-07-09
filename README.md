@@ -1,2 +1,80 @@
-# AI-Powered-Credit-Card-Fraud-Detection
-Machine Learning-based credit card fraud detection using Python and Power BI for fraud analysis and interactive data visualization
+# 💳 AI-Powered Credit Card Fraud Detection
+
+## 📌 Overview
+
+Credit card fraud has become a critical challenge in the digital payment ecosystem, causing significant financial losses and security concerns. This project focuses on identifying fraudulent transactions using Machine Learning techniques and transaction pattern analysis.
+
+A Logistic Regression model was developed to classify transactions as genuine or fraudulent, while Power BI was used to create an interactive dashboard for fraud analysis and business insights.
+
+---
+
+## 🎯 Objectives
+
+- Analyze credit card transaction data.
+- Identify fraud patterns through data analysis.
+- Build a Machine Learning model for fraud classification.
+- Evaluate model performance using classification metrics.
+- Visualize analytical insights using Power BI.
+
+---
+
+## 🛠️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Power BI
+
+---
+
+## 📂 Dataset
+
+**Credit Card Fraud Detection Dataset**
+
+The dataset contains anonymized credit card transactions labeled as genuine and fraudulent, enabling fraud detection model training and performance evaluation.
+
+---
+
+## 📊 Dashboard Features
+
+- Total Transactions Card
+- Genuine Transactions Card
+- Fraud Transactions Card
+- Fraud Percentage Card
+- Class Distribution Analysis
+- Transaction Distribution
+- Correlation Heatmap
+- Confusion Matrix
+- Interactive Power BI Dashboard
+
+---
+
+## ✨ Key Features
+
+- Data Preprocessing & Cleaning
+- Exploratory Data Analysis (EDA)
+- Fraud Pattern Analysis
+- Logistic Regression Model
+- Model Performance Evaluation
+- Interactive Power BI Dashboard
+- Business-Oriented Data Visualization
+
+---
+
+## 💼 Business Value
+
+- Supports early detection of fraudulent transactions.
+- Helps reduce financial losses caused by fraud.
+- Provides meaningful insights for data-driven decision-making.
+- Demonstrates the practical application of Machine Learning and Business Intelligence in the financial domain.
+
+---
+
+## 👩‍💻 Authors
+
+**Tejaswini S.**
+
+**Loga Ratcheni R.**
