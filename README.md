@@ -72,9 +72,17 @@ The dataset contains anonymized credit card transactions labeled as genuine and 
 - Demonstrates the practical application of Machine Learning and Business Intelligence in the financial domain.
 
 ---
+## 🚀 Future Improvements
+
+- Implement advanced machine learning models such as XGBoost and Random Forest.
+- Deploy the model as a web application using Flask or Streamlit.
+- Enable real-time fraud detection using live transaction data.
+- Improve model performance through hyperparameter tuning.
 
 ## 👩‍💻 Authors
 
 **Tejaswini S.**
 
 **Loga Ratcheni R.**
+
+
