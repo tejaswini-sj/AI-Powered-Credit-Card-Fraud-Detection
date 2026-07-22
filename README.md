@@ -1,5 +1,4 @@
-# 💳 AI-Powered Credit Card Fraud Detection
-Using Python and Machine Learning.
+# 💳 AI-Powered Credit Card Fraud Detection using Python and Machine Learning.
 
 ## 📌 Overview
 
