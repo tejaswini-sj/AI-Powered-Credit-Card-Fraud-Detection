@@ -1,5 +1,5 @@
 # 💳 AI-Powered Credit Card Fraud Detection
-
+Using Python and Machine Learning
 ## 📌 Overview
 
 Credit card fraud has become a critical challenge in the digital payment ecosystem, causing significant financial losses and security concerns. This project focuses on identifying fraudulent transactions using Machine Learning techniques and transaction pattern analysis.
